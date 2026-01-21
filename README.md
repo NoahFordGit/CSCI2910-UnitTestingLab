@@ -1,2 +1,4 @@
 # CSCI2910-UnitTestingLab
-Unit testing lab for CSCI2910 -- Serverside Web Programming
+A Unit Testing introduction lab using Xunit for testing methods derived from a previous API lab.
+
+Features tests for a CatFact Class, Basic Math Class, and Text Utility Class.
